@@ -1,0 +1,88 @@
+/* Loader.css */
+.loader-container {
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  color: #00fff7;
+  text-align: center;
+  font-family: "Orbitron", sans-serif;
+  overflow: hidden;
+  padding: 20px;
+  box-sizing: border-box;
+}
+
+.loader-title {
+  font-size: 2.5rem;
+  letter-spacing: 2px;
+  margin-bottom: 30px;
+  text-shadow: 0 0 10px #00fff7;
+}
+
+.glow-line {
+  height: 4px;
+  background: linear-gradient(90deg, #00fff7, #0099ff);
+  box-shadow: 0 0 10px #00fff7, 0 0 20px #0099ff;
+  border-radius: 10px;
+  margin-bottom: 20px;
+  width: 0%;
+}
+
+.loader-subtext {
+  font-size: 1.1rem;
+  color: #888;
+  margin-top: 10px;
+}
+
+/* ----------------------------- */
+/* 💻 Medium Devices (Tablets) */
+@media only screen and (max-width: 1024px) {
+  .loader-title {
+    font-size: 2rem;
+  }
+
+  .loader-subtext {
+    font-size: 1rem;
+  }
+
+  .glow-line {
+    height: 3px;
+  }
+}
+
+/* 📱 Small Devices (Phones) */
+@media only screen and (max-width: 720px) {
+  .loader-title {
+    font-size: 1.7rem;
+    margin-bottom: 20px;
+  }
+
+  .loader-subtext {
+    font-size: 0.95rem;
+  }
+
+  .glow-line {
+    height: 3px;
+    margin-bottom: 15px;
+  }
+
+  .loader-container {
+    padding: 10px;
+  }
+}
+
+/* 📱 Extra Small Devices */
+@media only screen and (max-width: 480px) {
+  .loader-title {
+    font-size: 1.4rem;
+  }
+
+  .loader-subtext {
+    font-size: 0.9rem;
+  }
+
+  .glow-line {
+    height: 2.5px;
+  }
+}

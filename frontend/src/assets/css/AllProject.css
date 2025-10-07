@@ -1,0 +1,88 @@
+h2 {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+/* Full table background */
+.ant-table {
+  background-color: #373737;
+  color: white;
+}
+
+/* Ensure AntD Table Header is Black */
+.ant-table-thead > tr > th {
+  background-color: #373737 !important;
+  color: white !important;
+  border-color: #f5f5f5 !important;
+}
+
+/* Table body background and text */
+.ant-table-tbody > tr > td {
+  background-color: #373737;
+  color: white;
+  border-color: #f5f5f5; /* off-white lines */
+}
+
+/* Table row hover effect */
+.ant-table-tbody > tr:hover {
+  background-color: #2c2c2c !important; /* Darker black on hover */
+}
+
+/* Optional: Custom hover color for the table row cells */
+.ant-table-tbody > tr:hover > td {
+  background-color: #2c2c2c !important;
+}
+
+
+/* Hover state for pagination buttons */
+.ant-pagination-item:hover {
+  background-color: #2c2c2c !important; /* Darker background on hover */
+  color: white !important; /* Ensure text stays white */
+}
+
+/* Active page item style */
+.ant-pagination-item-active {
+  background-color: #2c2c2c !important; /* Active page button background */
+  color: white !important; /* Active page button text color */
+  border-color: #f5f5f5; /* Border color to match the table */
+}
+
+/* Pagination buttons without hover effect */
+.ant-pagination-item {
+  background-color: #373737; /* Keep it dark */
+  color: white; /* Keep text white */
+  border-color: #f5f5f5; /* Set border color */
+}
+/* 
+Make sure date column cells match other table cells
+.date-cell {
+  background-color: #373737 !important;
+  color: white !important;
+  border-color: #f5f5f5 !important;
+}
+
+Also handle hover
+.ant-table-tbody > tr:hover > td .date-cell {
+  background-color: #2c2c2c !important;
+}
+ */
+.ant-table-thead > tr > th.ant-table-column-sort {
+  background-color: #373737 !important;
+  color: white !important;
+  border-color: #f5f5f5 !important;
+}
+
+
+
+/* Prev/Next buttons */
+.ant-pagination-prev, .ant-pagination-next {
+  background-color: #373737;
+  color: white;
+  border-color: #f5f5f5;
+}
+
+/* Hover effect for arrows */
+.ant-pagination-prev:hover, .ant-pagination-next:hover {
+  background-color: #2c2c2c !important;
+  color: white !important;
+}

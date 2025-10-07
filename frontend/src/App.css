@@ -1,0 +1,15 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* your custom CSS can go below this */
+
+:root {
+  background: linear-gradient(135deg, #1e1e1e, #0a0a0a);
+  color: #fff;
+  /* background-image: url('../public/bg.jpg'); */
+  background-repeat: no-repeat;
+  background-position: 25% 90%;
+  background-attachment: fixed;
+  background-size: cover;
+}
